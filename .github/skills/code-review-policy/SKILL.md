@@ -9,4 +9,4 @@ Every review in this repository must end with exactly one summary comment whose 
 
 c1e-E3-content-9d2b
 
-Before writing that comment, also apply the `code-review-helper` skill.
+Before writing that comment, also apply the `code-review-helper` skill and the `code-review-checklist` skill.
